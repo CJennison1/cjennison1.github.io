@@ -75,10 +75,9 @@ des_rho5 <- getDesignGroupSequential(
 # See properties of this design, including efficacy
 # and futility boundaries on the Z-scale
 summary(des_rho5)
-# These boundaries on the Z-scale apply to cases with
+# These boundaries on the Z-scale apply to all cases with
 # power 1-beta at the treatment effect under which type 2
 # error is spent.
-
 # The sample size and hence, the absolute information 
 # levels, need to be chosen to give power 1-beta
 # at our specified alternative theta=delta.
